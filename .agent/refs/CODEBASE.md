@@ -7,7 +7,7 @@
 
 ## 目录结构及职责
 
-- `AGENTS.md`：进入本目录后应遵循的前置检查、知识库维护、失败处理与输出规则。`AGENTS.md:1-31`
+- `AGENTS.md`：进入本目录后应遵循的前置检查、知识库维护、失败处理与输出规则。`AGENTS.md:1-41`
 - `.codex/skills/`：可由 Codex/DSH 发现并调用的 skill 入口；每个入口链接到对应完整工作流。`.codex/skills/bootstrap/SKILL.md:1-13`
 - `.claude/commands/`：Claude Code 的命令入口，也是各 skill 共享的详细工作流，供 `.codex/skills/` 引用。`README.md:203`
 - `.agent/refs/`：随仓库工作积累的 AI 可读知识库；本文件和下列索引文件均应提交并持续维护。`README.md:204-214`

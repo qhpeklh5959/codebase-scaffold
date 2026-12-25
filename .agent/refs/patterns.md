@@ -4,7 +4,7 @@
 
 1. 进入仓库后，读取 `CODEBASE.md` 和与任务相关的 refs；该前置检查由 `AGENTS.md` 要求。`AGENTS.md:7-12`
 2. 直接描述要修改的功能，或使用 `$extend` 明确要求实现方法、类或恢复遮蔽目标。`.codex/skills/extend/SKILL.md:6-8`
-3. 按仓库已有构建工具执行验证；若失败，记录根因并最多重试三次。`AGENTS.md:28`
+3. 按仓库已有构建工具执行验证；若失败，记录根因并最多重试三次。`AGENTS.md:37`
 4. 任务结束后调用 `$reflect`，将新观察写回 refs，并维护定制 skill 建议。`.codex/skills/reflect/SKILL.md:6-8`
 
 ## 陪跑式实现

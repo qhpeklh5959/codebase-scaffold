@@ -19,7 +19,7 @@
 
 ## 核心配置文件
 
-- `AGENTS.md`：定义所有任务的知识库前置检查、refs 维护规则和失败处理上限。`AGENTS.md:5-31`
+- `AGENTS.md`：定义所有任务的知识库前置检查、refs 维护规则和失败处理上限。`AGENTS.md:5-40`
 - `.claude/commands/`：Claude Code 的 `/` 命令入口，同时保存各 skill 的共享工作流。`README.md:203`
 - `.dsh/skills`：DSH 的 skill 发现入口，软链到 `../.codex/skills`。`README.md:233-255`
 - `shadow-state.md`：`shadow`、`extend`、`rollback` 的唯一共享状态文件。`.agent/refs/shadow-state.md:1-9`

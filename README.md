@@ -185,7 +185,7 @@ $reflect
 
 | 路径 | 说明 |
 |------|------|
-| `AGENTS.md` | Codex / DSH Agent 行为规则（前置检查、重试规则、输出规范） |
+| `AGENTS.md` | Codex / DSH Agent 行为规则（前置检查、进展汇报、重试规则、输出规范） |
 | `.codex/skills/bootstrap/SKILL.md` | 分析代码库，初始化 `.agent/refs/` |
 | `.codex/skills/companion/SKILL.md` | 计划与 checklist 先行地陪跑开发，同步已验证的知识库 |
 | `.codex/skills/extend/SKILL.md` | 实现方法或类；若目标处于 shadow 状态，自动切换为恢复模式（支持包级） |
